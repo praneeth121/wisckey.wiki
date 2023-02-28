@@ -4,10 +4,8 @@
 * The keys are updated every time a put or delete method is called on the database.
 * Once a GC is completed, the keys will be deleted.
 * Steps:
-> Read the Manifest file \& Find the SST files that have more than 40% of garbage
-> Find the Garbage SST files with consecutive keys;
+> Read the Manifest file \& Find the SST files that have more than 40% of garbage \n
 > Find the Garbage SST files with consecutive keys
 > For every >=2 Neighbouring Garbage Files, call compaction;
-> For every >=2 Neighbouring Garbage Files, call compaction
-> Purge the obsolete phy_key's vector;
+> Purge the obsolete phy_key's vector
 
