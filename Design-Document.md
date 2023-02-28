@@ -1,1 +1,1 @@
-Welcome to the wisckey wiki!
+Welcome to the NewDB wiki!
