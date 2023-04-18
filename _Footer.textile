@@ -9,3 +9,10 @@
 3. For every >=2 Neighbouring Garbage Files, call compaction
 4. Purge the obsolete phy_key's vector
 
+
+Metrics to think on: (Tradeoff's)
+
+1. At the end of GC, not all dead keys will be removed from the database. So the system would have space amplification as well as write implication. Write amplification should be less than the other database but with a tradeoff with space amplification.
+2. No. Dead keys in the system should also be considered after the Garbage Collection.
+3. The no of files to limit can be decided by the number of garbage keys in the keys file. So the total file size after compaction would be matched with the level SST file size. 
+4. Apart from amplification factors, we need to consider the RAM Memory for storage and performance effects due to the locking mechanism for PUT and DELETE Operation.
